@@ -10,12 +10,20 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
+  /* Modern Luxury Theme */
+  --color-brand-dark: #0B0F19; /* Deep Navy/Black */
+  --color-brand-gold: #FCD34D; /* Amber 300 */
+  --color-brand-gold-glow: #F59E0B; /* Amber 500 */
+  --color-brand-accent: #6366F1; /* Indigo 500 */
+  --color-glass: rgba(255, 255, 255, 0.05);
+  --color-glass-border: rgba(255, 255, 255, 0.1);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #0B0F19;
+    --foreground: #F1F5F9;
   }
 }
 
